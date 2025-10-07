@@ -1,0 +1,28 @@
+<div class="todo-wrapper">
+  <h1>Minhas Tarefas</h1>
+
+  <div class="input-group">
+    <input [(ngModel)]="newTask" placeholder="Nova tarefa" />
+    <button (click)="addTodo()">Adicionar</button>
+  </div>
+
+  <div *ngFor="let todo of todos; trackBy: trackById" class="todo-item" [ngClass]="{'done': todo.done}">
+    <input type="checkbox" [(ngModel)]="todo.done" />
+
+    <textarea
+      #taskTextarea
+      class="task-text"
+      [(ngModel)]="todo.description"
+      [readonly]="!todo.editando"
+      (keyup.enter)="salvarEdicao(todo)"
+      (input)="autoResize($event)"
+      rows="1"
+    ></textarea>
+
+    <div class="actions">
+      <button *ngIf="!todo.editando" class="editar-btn" (click)="editar(todo)">Editar</button>
+      <button *ngIf="todo.editando" class="salvar-btn" (click)="salvarEdicao(todo)">Salvar</button>
+      <button class="remover-btn" (click)="removeTodo(todo)">Deletar</button>
+    </div>
+  </div>
+</div>
