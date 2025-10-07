@@ -1,0 +1,45 @@
+2025-10-07 07:47:37.380581-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa... (294)"; SQL statement:
+update todo set description=?,done=? where id=? [22001-232]
+2025-10-07 08:05:15.745537-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'resizeAllTextareas(): void {   this.textareas.forEach(textareaRef => {     cons... (784)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:16.560490-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'resizeAllTextareas(): void {   this.textareas.forEach(textareaRef => {     cons... (784)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:17.056915-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'resizeAllTextareas(): void {   this.textareas.forEach(textareaRef => {     cons... (784)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:17.208103-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'resizeAllTextareas(): void {   this.textareas.forEach(textareaRef => {     cons... (784)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:54.264712-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'Quero comer um cuzinho preto e cheiroso e gostosoQuero comer um cuzinho preto e... (294)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:54.792351-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'Quero comer um cuzinho preto e cheiroso e gostosoQuero comer um cuzinho preto e... (294)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:54.967965-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'Quero comer um cuzinho preto e cheiroso e gostosoQuero comer um cuzinho preto e... (294)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:55.114337-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'Quero comer um cuzinho preto e cheiroso e gostosoQuero comer um cuzinho preto e... (294)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:55.249349-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'Quero comer um cuzinho preto e cheiroso e gostosoQuero comer um cuzinho preto e... (294)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:55.496947-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'Quero comer um cuzinho preto e cheiroso e gostosoQuero comer um cuzinho preto e... (294)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:55.720357-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'Quero comer um cuzinho preto e cheiroso e gostosoQuero comer um cuzinho preto e... (294)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:05:55.928600-03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLDataException: Value too long for column "DESCRIPTION CHARACTER VARYING(255)": "'Quero comer um cuzinho preto e cheiroso e gostosoQuero comer um cuzinho preto e... (294)"; SQL statement:
+insert into todo (description,done,id) values (?,?,default) [22001-232]
+2025-10-07 08:09:51.651096-03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "drop [*]database TODO"; expected "TABLE, INDEX, USER, SEQUENCE, CONSTANT, TRIGGER, MATERIALIZED, VIEW, ROLE, ALIAS, SCHEMA, ALL OBJECTS, DOMAIN, TYPE, AGGREGATE, SYNONYM"; SQL statement:
+drop database TODO [42001-232]
+2025-10-07 08:12:00.754366-03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]TODO"; expected "TRUNCATE"; SQL statement:
+TODO [42001-232]
